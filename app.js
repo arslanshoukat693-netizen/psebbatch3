@@ -17,6 +17,11 @@ app.get('/about', (req, res) => {
     res.send('This is the About Page');
 });
 
+// About Route
+app.get('/signup', (req, res) => {
+    res.send('This is the Signup Page');
+});
+
 // API Route
 app.get('/api/users', (req, res) => {
     res.json([
